@@ -1,0 +1,2 @@
+"nrf":"/opt/ncs/nrf":"/opt/ncs/nrf/sysbuild"
+"mcuboot":"/opt/ncs/bootloader/mcuboot":"/opt/ncs/bootloader/mcuboot/boot/zephyr/sysbuild"

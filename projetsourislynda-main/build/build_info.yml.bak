@@ -1,0 +1,56 @@
+cmake:
+  application:
+    configuration-dir: '/home/code/workspace/ProjectSouris'
+    source-dir: '/home/code/workspace/ProjectSouris'
+  board:
+    name: 'bbc_microbit_v2'
+    path:
+     - '/opt/ncs/zephyr/boards/bbc/microbit_v2'
+    qualifiers: 'nrf52833'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/opt/ncs/nrf/dts/bindings'
+     - '/opt/ncs/zephyr/dts/bindings'
+    files:
+     - '/opt/ncs/zephyr/boards/bbc/microbit_v2/bbc_microbit_v2.dts'
+    include-dirs:
+     - '/opt/ncs/nrf/include'
+     - '/opt/ncs/nrf/dts/common'
+     - '/opt/ncs/nrf/dts/riscv'
+     - '/opt/ncs/nrf/dts/arm'
+     - '/opt/ncs/nrf/dts'
+     - '/opt/ncs/zephyr/include'
+     - '/opt/ncs/zephyr/include/zephyr'
+     - '/opt/ncs/zephyr/dts/common'
+     - '/opt/ncs/zephyr/dts/vendor'
+     - '/opt/ncs/zephyr/dts/rx'
+     - '/opt/ncs/zephyr/dts/x86'
+     - '/opt/ncs/zephyr/dts/xtensa'
+     - '/opt/ncs/zephyr/dts/sparc'
+     - '/opt/ncs/zephyr/dts/riscv'
+     - '/opt/ncs/zephyr/dts/posix'
+     - '/opt/ncs/zephyr/dts/arm64'
+     - '/opt/ncs/zephyr/dts/arm'
+     - '/opt/ncs/zephyr/dts/arc'
+     - '/opt/ncs/zephyr/dts'
+  kconfig:
+    files:
+     - '/opt/ncs/zephyr/boards/bbc/microbit_v2/bbc_microbit_v2_defconfig'
+     - '/home/code/workspace/ProjectSouris/prj.conf'
+    user-files:
+     - '/home/code/workspace/ProjectSouris/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/opt/zephyr-sdk-0.17.4'
+  vendor-specific:
+    nordic:
+      svdfile: '/opt/ncs/modules/hal/nordic/nrfx/mdk/nrf52833.svd'
+  zephyr:
+    version: '4.1.99'
+    zephyr-base: '/opt/ncs/zephyr'
+version: '0.1.0'
+west:
+  command: '/opt/venv/bin/west build -b bbc_microbit_v2 --no-sysbuild'
+  topdir: '/opt/ncs'
+  version: '1.4.0'

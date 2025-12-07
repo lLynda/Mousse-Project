@@ -1,0 +1,2 @@
+# Load Sysbuild board Kconfig descriptions.
+osource "/opt/ncs/zephyr/boards/bbc/microbit_v2/Kconfig.sysbuild"
